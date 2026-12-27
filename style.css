@@ -1,0 +1,4 @@
+body{margin:0;background:#12102b;color:#ffe2a8;font:16px/1.5 Georgia,serif;text-align:center}
+canvas{width:min(100vw,178vh);max-width:100%;display:block;margin:auto;touch-action:none}
+nav{display:flex;justify-content:center;gap:8px;margin-top:8px}
+button{font:inherit;min-width:56px;min-height:52px;background:#7a2e16;color:#ffe2a8;border:2px solid #ffb13b;border-radius:10px;touch-action:none;user-select:none}
